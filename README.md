@@ -19,10 +19,19 @@
 
 | 版本 | 適合 | 價錢 |
 |---|---|---|
-| 🌸 **Nil 版** | 嗰年冇帳戶要報 | US$149／年 |
-| 🐷 **全功能版** | 有帳戶數據（Excel／CSV 匯入、控制人、更正／作廢／修訂） | US$299／年 |
+| 🌸 **Nil 版** | 嗰年冇帳戶要報 | US$149／申报年度 |
+| 🐷 **全功能版** | 有帳戶數據（Excel／CSV 匯入、控制人、更正／作廢／修訂） | US$299／申报年度 |
 
-一個 Setup.exe 包晒兩個版本，授權碼決定用邊版。一碼一機，綁定公司名，一年有效。
+一個 Setup.exe 包晒兩個版本，授權碼決定用邊版。一碼一機，只綁定 GIIN（公司名寫法唔同冇問題），跟申報年度。
+
+### 授權同新手舒適
+
+- 📅 跟申報年度：2027 年買包 2026 年度、2028 年買包 2027 年度、2029 年買包 2028 年度；到期係啟用年下一年 12 月 31
+- 🔒 只綁 GIIN，公司名寫法唔同冇問題；一碼一機，同機重裝／重新啟用免費
+- 🖱️ 貼授權碼，或者拖 `.key`／`.txt`／授權 ZIP 入授權卡自動啟用；啟用後可以匯出授權 ZIP 備份
+- 🐷 GIIN 啱會出確認卡（公司名、地址、GIIN、國家、年份、類別）連豬仔動畫；唔啱紅框搖晃
+- 🔍 頂部 A−／A＋ 縮放；Edge 翻譯、儲存密碼、自動填表等彈窗已停用，唔會嚇新手
+- 📥 IDES 回覆揀 DEMO 示範 ZIP 會自動示範模式，內置測試證書，撳檢查就得
 
 ### 2025 參考範例同試用
 
@@ -82,10 +91,19 @@
 
 | Edition | For | Price |
 |---|---|---|
-| 🌸 **Nil** | No reportable accounts this year | US$149 / year |
-| 🐷 **Full** | Account data (Excel/CSV import, substantial owners, correct/void/amend) | US$299 / year |
+| 🌸 **Nil** | No reportable accounts this year | US$149 / report year |
+| 🐷 **Full** | Account data (Excel/CSV import, substantial owners, correct/void/amend) | US$299 / report year |
 
-One Setup.exe contains both editions; your licence key decides which activates. One key, one PC, bound to your company name, valid one year.
+One Setup.exe contains both editions; your licence key decides which activates. One key, one PC, bound to your GIIN only (company-name spelling may differ), by report year.
+
+### Licence & beginner comfort
+
+- 📅 By report year: buy in 2027 covers report year 2026, 2028 covers 2027, 2029 covers 2028; expiry is 31 Dec of the year after activation
+- 🔒 Bound to GIIN only — company-name spelling may differ; one key, one PC, same-PC reinstall/reactivation free
+- 🖱️ Paste the key, or drag a `.key` / `.txt` / licence ZIP onto the licence card to activate; export a licence ZIP backup afterwards
+- 🐷 A correct GIIN shows a confirm card (company, address, GIIN, country, year, category) with pig animation; a mismatch shakes in red
+- 🔍 A− / A+ zoom at the top; Edge translate, save-password and autofill popups are disabled so beginners are not startled
+- 📥 Picking a DEMO reply ZIP switches to demo mode automatically with the built-in test certificate — just press check
 
 ### 2025 reference demo & trial
 
@@ -145,10 +163,19 @@ One Setup.exe contains both editions; your licence key decides which activates. 
 
 | 版本 | 适合 | 价格 |
 |---|---|---|
-| 🌸 **Nil 版** | 那年没有账户要报 | US$149／年 |
-| 🐷 **全功能版** | 有账户数据（Excel／CSV 导入、控制人、更正／作废／修订） | US$299／年 |
+| 🌸 **Nil 版** | 那年没有账户要报 | US$149／申报年度 |
+| 🐷 **全功能版** | 有账户数据（Excel／CSV 导入、控制人、更正／作废／修订） | US$299／申报年度 |
 
-一个 Setup.exe 包含两个版本，授权码决定用哪版。一码一机，绑定公司名，一年有效。
+一个 Setup.exe 包含两个版本，授权码决定用哪版。一码一机，只绑定 GIIN（公司名写法不同没问题），按申报年度。
+
+### 授权和新手舒适
+
+- 📅 按申报年度：2027 年买包 2026 年度、2028 年买包 2027 年度、2029 年买包 2028 年度；到期是启用年下一年 12 月 31
+- 🔒 只绑 GIIN，公司名写法不同没问题；一码一机，同机重装／重新启用免费
+- 🖱️ 粘授权码，或者拖 `.key`／`.txt`／授权 ZIP 到授权卡自动启用；启用后可导出授权 ZIP 备份
+- 🐷 GIIN 正确会出确认卡（公司名、地址、GIIN、国家、年份、类别）连小猪动画；不正确红框摇晃
+- 🔍 顶部 A−／A＋ 缩放；Edge 翻译、保存密码、自动填表等弹窗已停用，不会吓新手
+- 📥 IDES 回复选 DEMO 示范 ZIP 会自动示范模式，内置测试证书，按检查即可
 
 ### 2025 参考范例和试用
 
@@ -208,10 +235,19 @@ One Setup.exe contains both editions; your licence key decides which activates. 
 
 | 版 | 対象 | 価格 |
 |---|---|---|
-| 🌸 **Nil版** | 報告対象口座なし | US$149／年 |
-| 🐷 **フル版** | 口座データあり（Excel／CSV 取込、実質的支配者、訂正／無効／修正） | US$299／年 |
+| 🌸 **Nil版** | 報告対象口座なし | US$149／申报年度 |
+| 🐷 **フル版** | 口座データあり（Excel／CSV 取込、実質的支配者、訂正／無効／修正） | US$299／申报年度 |
 
-Setup.exe 1つに両版入り、ライセンスキーで版が決まります。1キー1PC、会社名に紐付け、1年間有効。
+Setup.exe 1つに両版入り、ライセンスキーで版が決まります。1キー1PC、GIIN のみに紐付け（会社名の表記違いは問題なし）、報告年度制。
+
+### ライセンスと初心者への配慮
+
+- 📅 報告年度制：2027年購入で2026年度、2028年で2027年度、2029年で2028年度をカバー。期限は有効化した翌年の12月31日
+- 🔒 GIIN のみに紐付け、会社名の表記違いは問題なし。1キー1PC、同一PCの再インストール／再有効化は無料
+- 🖱️ キーを貼るか、`.key`／`.txt`／ライセンスZIPをカードにドラッグで自動有効化。後でライセンスZIPを書き出してバックアップ可能
+- 🐷 GIIN が正しいと確認カード（会社名・住所・GIIN・国・年度・区分）とアニメーション表示。不一致は赤く震えます
+- 🔍 上部に A−／A＋ ズーム。Edge の翻訳・パスワード保存・自動入力ポップアップは無効化済み
+- 📥 DEMO 返信ZIPを選ぶと自動でデモモード、テスト証明書内蔵でチェックを押すだけ
 
 ### 2025 参考デモとトライアル
 
@@ -271,10 +307,19 @@ Setup.exe 1つに両版入り、ライセンスキーで版が決まります。
 
 | 버전 | 대상 | 가격 |
 |---|---|---|
-| 🌸 **Nil** | 신고할 계좌 없음 | US$149/년 |
-| 🐷 **Full** | 계좌 데이터 있음 (Excel/CSV 가져오기, 실질 지배자, 정정/무효/수정) | US$299/년 |
+| 🌸 **Nil** | 신고할 계좌 없음 | US$149/보고연도 |
+| 🐷 **Full** | 계좌 데이터 있음 (Excel/CSV 가져오기, 실질 지배자, 정정/무효/수정) | US$299/보고연도 |
 
-Setup.exe 하나에 두 버전 모두 포함, 라이선스 키로 버전이 결정됩니다. 키 1개 PC 1대, 회사명 연동, 1년 유효.
+Setup.exe 하나에 두 버전 모두 포함, 라이선스 키로 버전이 결정됩니다. 키 1개 PC 1대, GIIN에만 연동(회사명 표기가 달라도 됩니다), 보고연도 기준.
+
+### 라이선스와 초보자 배려
+
+- 📅 보고연도 기준: 2027년 구매 시 2026년도, 2028년은 2027년도, 2029년은 2028년도 포함. 만료는 활성화 다음 해 12월 31일
+- 🔒 GIIN에만 연동, 회사명 표기가 달라도 됩니다. 키 1개 PC 1대, 같은 PC 재설치/재활성화 무료
+- 🖱️ 키를 붙여넣거나 `.key`/`.txt`/라이선스 ZIP을 카드에 끌어다 놓으면 자동 활성화. 이후 라이선스 ZIP 백업 내보내기 가능
+- 🐷 GIIN이 맞으면 확인 카드(회사명, 주소, GIIN, 국가, 연도, 유형)와 애니메이션 표시, 틀리면 빨갛게 흔들립니다
+- 🔍 상단 A−/A+ 확대. Edge 번역, 비밀번호 저장, 자동완성 팝업 비활성화
+- 📥 DEMO 회신 ZIP 선택 시 자동 데모 모드, 테스트 인증서 내장으로 확인만 누르면 됩니다
 
 ### 2025 참고 데모와 체험
 
@@ -334,10 +379,19 @@ Setup.exe 하나에 두 버전 모두 포함, 라이선스 키로 버전이 결�
 
 | Edición | Para | Precio |
 |---|---|---|
-| 🌸 **Nil** | Sin cuentas declarables este año | US$149 / año |
-| 🐷 **Full** | Con datos de cuentas (importar Excel/CSV, titulares sustanciales, corregir/anular) | US$299 / año |
+| 🌸 **Nil** | Sin cuentas declarables este año | US$149 / año de reporte |
+| 🐷 **Full** | Con datos de cuentas (importar Excel/CSV, titulares sustanciales, corregir/anular) | US$299 / año de reporte |
 
-Un solo Setup.exe contiene ambas ediciones; tu clave decide cuál se activa. Una clave, un PC, vinculada a tu empresa, válida un año.
+Un solo Setup.exe contiene ambas ediciones; tu clave decide cuál se activa. Una clave, un PC, vinculada solo a tu GIIN (la grafía del nombre puede diferir), por año de reporte.
+
+### Licencia y comodidad
+
+- 📅 Por año de reporte: comprar en 2027 cubre 2026, 2028 cubre 2027, 2029 cubre 2028; vence el 31 de diciembre del año siguiente a la activación
+- 🔒 Vinculada solo al GIIN; la grafía del nombre puede diferir. Una clave, un PC, reinstalar/reactivar en el mismo PC gratis
+- 🖱️ Pega la clave o arrastra un `.key` / `.txt` / ZIP de licencia a la tarjeta para activar; luego exporta un ZIP de licencia de respaldo
+- 🐷 Un GIIN correcto muestra tarjeta de confirmación (empresa, dirección, GIIN, país, año, categoría) con animación; si no coincide, vibra en rojo
+- 🔍 Zoom A− / A+ arriba; ventanas de Edge (traducir, guardar contraseña, autocompletar) desactivadas
+- 📥 Elegir un ZIP DEMO de respuesta activa el modo demo automático con certificado de prueba integrado
 
 ### Demo de referencia 2025 y prueba
 
@@ -397,10 +451,19 @@ Un solo Setup.exe contiene ambas ediciones; tu clave decide cuál se activa. Una
 
 | Edition | Für | Preis |
 |---|---|---|
-| 🌸 **Nil** | Keine meldepflichtigen Konten in diesem Jahr | US$149 / Jahr |
-| 🐷 **Full** | Mit Kontodaten (Excel/CSV-Import, wesentliche Eigentümer, Korrektur/Storno) | US$299 / Jahr |
+| 🌸 **Nil** | Keine meldepflichtigen Konten in diesem Jahr | US$149 / Berichtsjahr |
+| 🐷 **Full** | Mit Kontodaten (Excel/CSV-Import, wesentliche Eigentümer, Korrektur/Storno) | US$299 / Berichtsjahr |
 
-Ein Setup.exe enthält beide Editionen; dein Lizenzschlüssel entscheidet. Ein Schlüssel, ein PC, an deine Firma gebunden, ein Jahr gültig.
+Ein Setup.exe enthält beide Editionen; dein Lizenzschlüssel entscheidet. Ein Schlüssel, ein PC, nur an deine GIIN gebunden (Schreibweise des Firmennamens darf abweichen), nach Berichtsjahr.
+
+### Lizenz & Komfort
+
+- 📅 Nach Berichtsjahr: Kauf 2027 deckt 2026, 2028 deckt 2027, 2029 deckt 2028; Ablauf 31. Dezember des Jahres nach Aktivierung
+- 🔒 Nur an die GIIN gebunden, Schreibweise des Firmennamens darf abweichen. Ein Schlüssel, ein PC, Neuinstallation/Reaktivierung auf demselben PC kostenlos
+- 🖱️ Schlüssel einfügen oder `.key` / `.txt` / Lizenz-ZIP auf die Karte ziehen; danach Lizenz-ZIP als Backup exportieren
+- 🐷 Korrekte GIIN zeigt Bestätigungskarte (Firma, Adresse, GIIN, Land, Jahr, Kategorie) mit Animation; Abweichung schüttelt rot
+- 🔍 A− / A+ Zoom oben; Edge-Popups (Übersetzen, Passwort speichern, Autofill) deaktiviert
+- 📥 DEMO-Antwort-ZIP wählen schaltet automatisch in den Demo-Modus mit eingebautem Testzertifikat
 
 ### 2025-Referenzdemo & Testversion
 
