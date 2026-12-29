@@ -4,6 +4,14 @@
 
 [繁體中文](#繁體中文) · [English](#english) · [简体中文](#简体中文) · [日本語](#日本語) · [한국어](#한국어) · [Español](#español) · [Deutsch](#deutsch)
 
+> 🌐 **網站 Website ウェブサイト 웹사이트 Sitio web Website:** https://kelvinct.github.io/FATCA-Piggy/
+>
+> 🛒 **購買 Buy 購入 구매 Comprar Kaufen:** [Nil US$149](https://buy.polar.sh/polar_cl_Ojh2qS2MblSBNh6hobeG3gRJm0nGvRDAhsJbm3r7t1W) · [Full US$299](https://buy.polar.sh/polar_cl_z55IGxtuAuwAN2l3w5cjh1cIooM7cDnJVnArW0GiTLi) — Polar
+>
+> 🧪 **29 日免費試用 Free 29-day trial 29日間無料トライアル 29일 무료 체험 Prueba gratuita de 29 días 29 Tage kostenlos testen:** [Releases](../../releases) `FATCA-Piggy-Setup.exe`
+>
+> 🔐 **SHA-256:** `8bba3cf4daca36cc726b19e86712e236dbd02937d1766fcfa0b887d31bbdf13c`
+
 ## 繁體中文
 
 **Windows 版 IDES Nil／帳戶報告製作工具** — 填表、豬仔驗證、下載 IDES ZIP、上傳 IRS IDES Gateway。介面七種語言，新手助手一步一步帶。
@@ -69,8 +77,8 @@
 
 ### 下載同購買
 
-- 下載：[Releases](../../releases) 拎 `FATCA-Piggy-Setup.exe`，核對 SHA-256 先開
-- 買授權：https://popsoft.gumroad.com/l/ifjuyov
+- 下載：[Releases](../../releases) 拎 `FATCA-Piggy-Setup.exe`，核對 SHA-256 `8bba3cf4…df13c` 先開
+- 買授權：https://kelvinct.github.io/FATCA-Piggy/ （Polar 購買 Buy via Polar）
 - 你需要自己嘅 GIIN、IDES 帳戶、數碼證書（.p12／.pfx）同 ides-support.com 最新 IRS 公鑰
 - ⚠️ 呢個係軟件工具，唔係稅務意見；sponsored entity／direct reporting NFFE 結構唔同，唔好用
 
@@ -141,8 +149,8 @@ One Setup.exe contains both editions; your licence key decides which activates. 
 
 ### Download & buy
 
-- Download: get `FATCA-Piggy-Setup.exe` from [Releases](../../releases) and check the SHA-256 before running
-- Buy a licence: https://popsoft.gumroad.com/l/ifjuyov
+- Download: get `FATCA-Piggy-Setup.exe` from [Releases](../../releases) and check the SHA-256 `8bba3cf4…df13c` before running
+- Buy a licence: https://kelvinct.github.io/FATCA-Piggy/ （Polar 購買 Buy via Polar）
 - You need your own GIIN, IDES account, digital certificate (.p12/.pfx) and the latest IRS public key from ides-support.com
 - ⚠️ This is a software tool, not tax advice. Sponsored entities / direct-reporting NFFEs have a different structure — do not use this tool
 
@@ -213,8 +221,8 @@ One Setup.exe contains both editions; your licence key decides which activates. 
 
 ### 下载和购买
 
-- 下载：[Releases](../../releases) 拿 `FATCA-Piggy-Setup.exe`，核对 SHA-256 后再开
-- 买授权：https://popsoft.gumroad.com/l/ifjuyov
+- 下载：[Releases](../../releases) 拿 `FATCA-Piggy-Setup.exe`，核对 SHA-256 `8bba3cf4…df13c` 后再开
+- 买授权：https://kelvinct.github.io/FATCA-Piggy/ （Polar 購買 Buy via Polar）
 - 你需要自己的 GIIN、IDES 账户、数字证书（.p12／.pfx）和 ides-support.com 最新 IRS 公钥
 - ⚠️ 这是软件工具，不是税务意见；sponsored entity／direct reporting NFFE 结构不同，不要用
 
@@ -285,8 +293,8 @@ Setup.exe 1つに両版入り、ライセンスキーで版が決まります。
 
 ### ダウンロードと購入
 
-- ダウンロード：[Releases](../../releases) から `FATCA-Piggy-Setup.exe` を入手し、SHA-256 を確認してから実行
-- ライセンス購入：https://popsoft.gumroad.com/l/ifjuyov
+- ダウンロード：[Releases](../../releases) から `FATCA-Piggy-Setup.exe` を入手し、SHA-256 `8bba3cf4…df13c` を確認してから実行
+- ライセンス購入：https://kelvinct.github.io/FATCA-Piggy/ （Polar 購買 Buy via Polar）
 - 自社の GIIN、IDES アカウント、デジタル証明書（.p12／.pfx）、ides-support.com の最新 IRS 公開鍵が必要です
 - ⚠️ ソフトウェアツールであり税務助言ではありません。Sponsored entity／direct reporting NFFE は構造が異なるため使用しないでください
 
@@ -357,8 +365,8 @@ Setup.exe 하나에 두 버전 모두 포함, 라이선스 키로 버전이 결�
 
 ### 다운로드와 구매
 
-- 다운로드: [Releases](../../releases)에서 `FATCA-Piggy-Setup.exe`를 받고 SHA-256 확인 후 실행
-- 라이선스 구매: https://popsoft.gumroad.com/l/ifjuyov
+- 다운로드: [Releases](../../releases)에서 `FATCA-Piggy-Setup.exe`를 받고 SHA-256 `8bba3cf4…df13c` 확인 후 실행
+- 라이선스 구매: https://kelvinct.github.io/FATCA-Piggy/ （Polar 購買 Buy via Polar）
 - 자체 GIIN, IDES 계정, 디지털 인증서(.p12/.pfx), ides-support.com 최신 IRS 공개키 필요
 - ⚠️ 소프트웨어 도구이며 세무 자문이 아닙니다. Sponsored entity/direct reporting NFFE는 구조가 달라 사용하지 마세요
 
@@ -429,8 +437,8 @@ Un solo Setup.exe contiene ambas ediciones; tu clave decide cuál se activa. Una
 
 ### Descarga y compra
 
-- Descarga: obtén `FATCA-Piggy-Setup.exe` en [Releases](../../releases) y verifica el SHA-256 antes de ejecutarlo
-- Comprar licencia: https://popsoft.gumroad.com/l/ifjuyov
+- Descarga: obtén `FATCA-Piggy-Setup.exe` en [Releases](../../releases) y verifica el SHA-256 `8bba3cf4…df13c` antes de ejecutarlo
+- Comprar licencia: https://kelvinct.github.io/FATCA-Piggy/ （Polar 購買 Buy via Polar）
 - Necesitas tu GIIN, cuenta IDES, certificado digital (.p12/.pfx) y la clave pública IRS más reciente de ides-support.com
 - ⚠️ Es una herramienta de software, no asesoramiento fiscal. Entidades patrocinadas / NFFE de declaración directa tienen otra estructura: no la uses
 
@@ -501,8 +509,8 @@ Ein Setup.exe enthält beide Editionen; dein Lizenzschlüssel entscheidet. Ein S
 
 ### Download & Kauf
 
-- Download: `FATCA-Piggy-Setup.exe` unter [Releases](../../releases) holen und SHA-256 vor dem Start prüfen
-- Lizenz kaufen: https://popsoft.gumroad.com/l/ifjuyov
+- Download: `FATCA-Piggy-Setup.exe` unter [Releases](../../releases) holen und SHA-256 `8bba3cf4…df13c` vor dem Start prüfen
+- Lizenz kaufen: https://kelvinct.github.io/FATCA-Piggy/ （Polar 購買 Buy via Polar）
 - Du brauchst eigene GIIN, IDES-Konto, digitales Zertifikat (.p12/.pfx) und den neuesten IRS-Schlüssel von ides-support.com
 - ⚠️ Software-Tool, keine Steuerberatung. Gesponserte Einheiten / Direct Reporting NFFEs haben eine andere Struktur — nicht verwenden
 
